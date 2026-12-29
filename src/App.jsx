@@ -1,24 +1,8 @@
 import { useState } from 'react';
-import github from '../public/github.svg';
+import { Link } from 'react-router';
+import Header from './components/Header';
+import Footer from './components/Footer';
 import './styles/App.css';
-
-function Header() {
-	return (
-		<header className="flex centered">
-      <h1>RRHS Game Club Minecraft Server</h1>
-		</header>
-	);
-};
-
-function Footer() {
-	return (
-   <footer className="flex centered">
-     <a target="_blank" rel="noopener" href="https://github.com/forkentiney/rrhs-gcmc/">
-       <img src={github} className="icon" alt="Github" />
-     </a>
-   </footer>
-	);
-};
 
 function Main() {
 	return (
@@ -33,6 +17,7 @@ function Main() {
       	<a className="button" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSfGzxDG8GCxsz4xRrTPk6PMQwGBnVlqTQlhNqsfHuFBiL5TQw/viewform">
       	  <button>Whitelist Application</button>
       	</a>
+				<Link to="/archive"><button>Archives</button></Link>
 			</div>
     </main>
 	);
@@ -41,7 +26,7 @@ function Main() {
 function App() {
   return (
 		<div id="main" className="flex column">
-			<Header />
+			<Header title="RRHS Game Club Minecraft Server"/>
 			<Main />
 			<Footer />
 		</div>

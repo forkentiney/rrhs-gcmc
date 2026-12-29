@@ -46,6 +46,20 @@ p {
 	text-shadow: 0 0 8px var(--bg-pane);
 }
 
+a {
+	color: var(--primary);
+}
+
+
+ul a {
+	text-decoration: none;
+	color: var(--subtext);
+}
+
+ul a:hover {
+	color: var(--text);
+}
+
 .flex {
 	display: flex;
 }
@@ -98,4 +112,5 @@ button:hover {
 .icon {
   height: 32px;
   max-width: 50px;
+	margin: 0 1em;
 }
