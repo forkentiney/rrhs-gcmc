@@ -1,0 +1,101 @@
+:root {
+	--bg-pane: hsl(330deg 10% 4%);
+	--pane: hsl(206deg 14% 10%);
+	--surface-dark: hsl(359deg 87% 21%);
+	--surface-medium: hsl(358deg 76% 36%);
+	--surface-light: hsl(359deg 77% 41%);
+	--overlay-dark: hsl(5deg 7% 67%);
+	--overlay-medium: hsl(0deg 0% 83%);
+	--overlay-light: hsl(330deg 9% 96%);
+	--text: hsl(0deg 0% 100%);
+	--subtext: hsl(0deg 0% 90%);
+	--primary: hsl(359deg 77% 56%);
+}
+
+body {
+	background-color: var(--pane);
+	color: var(--subtext);
+	font-size: 24px;
+  font-family: 'Fira Code', Courier, monospace;
+}
+
+h1 {
+  color: var(--text);
+  font-size: 40px;
+	text-align: center;
+	text-shadow: 0 0 16px var(--surface-dark);
+}
+
+header,
+footer,
+main {
+	padding: 2em 1em;
+}
+
+main {
+	margin: auto 0;
+}
+
+p + p,
+p + div,
+a + a {
+	margin: 1em;
+}
+
+p {
+	text-shadow: 0 0 8px var(--bg-pane);
+}
+
+.flex {
+	display: flex;
+}
+
+.centered {
+	align-items: center;
+	justify-content: center;
+}
+
+.column {
+	flex-direction: column;
+}
+
+.space-between {
+	justify-content: space-between;
+	align-items: center;
+}
+
+.text-centered {
+	text-align: center;
+}
+
+.wrap {
+	flex-wrap: wrap;
+}
+
+#main {
+	min-height: 100vh;
+}
+
+button {
+  margin: 8px 0;
+  background-color: var(--surface-light);
+  border-radius: 100px;
+	border: 2px solid var(--surface-medium);
+	box-shadow: 0 0 8px var(--bg-pane);
+  color: var(--subtext);
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  font-size: 16px;
+}
+
+button:hover {
+	background-color: var(--surface-dark);
+	box-shadow: 0 0 16px var(--bg-pane);
+}
+
+.icon {
+  height: 32px;
+  max-width: 50px;
+}
